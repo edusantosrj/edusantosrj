@@ -29,13 +29,6 @@ Minha atuação foca na convergência entre infraestrutura robusta e inovação.
 
 ---
 
-### 📁 Projetos Públicos no GitHub
-* **[AI-Agent-Orchestrator](LINK_AQUI):** Framework para integração de agentes de IA em fluxos de governança corporativa.
-* **[IT-Governance-Toolkit](LINK_AQUI):** Automação de checklists de conformidade e auditoria ISO 27001.
-* **[Performance-Dashboard-Realtime](LINK_AQUI):** Monitoramento de SLAs e disponibilidade de serviços de missão crítica.
-
----
-
 ### 🌐 Conecte-se comigo
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/edu-santos-rj/])
 [![Instagram](https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edusantosrj)
